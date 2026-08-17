@@ -2,14 +2,16 @@
 
 # 👋 Hi, I'm Samuel Setarge
 
-### 💻 Full-Stack Web Developer
+<a href="https://github.com/samvode27">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=800&lines=%F0%9F%92%BB+Full-Stack+Web+Developer;%F0%9F%9A%80+Software+Developer;%F0%9F%94%8C+RESTful+API+Developer;%F0%9F%8E%A8+Frontend+%26+Backend+Developer;%F0%9F%9A%80+Building+Scalable+Digital+Experiences" alt="Typing SVG" />
+</a>
 
-**Building scalable digital experiences.**
+### 🚀 Building scalable digital experiences.
 
 I build modern, scalable web applications and secure RESTful APIs with a strong focus on responsive user interfaces, authentication, database design, and reliable deployment.
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=samvode27&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=samvode27&label=Profile%20Views&style=flat" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/samvode27?label=Followers&style=flat" alt="GitHub Followers" />
   <img src="https://img.shields.io/github/stars/samvode27?label=Stars&style=flat" alt="GitHub Stars" />
 </p>
@@ -27,6 +29,7 @@ I build modern, scalable web applications and secure RESTful APIs with a strong 
 </p>
 
 </div>
+
 
 ---
 

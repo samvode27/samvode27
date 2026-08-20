@@ -17,7 +17,7 @@ I build modern, scalable web applications and secure RESTful APIs with a strong 
 </p>
 
 <p>
-  <a href="https://samuel-portfolio-xi.vercel.app/">
+  <a href="https://samvode-site.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Portfolio-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/samuel-setarige-29207a281">
@@ -288,7 +288,7 @@ System Architecture         ███████████████░░�
 
 <div align="center">
 
-<a href="https://samuel-portfolio-xi.vercel.app/">
+<a href="https://samvode-site.vercel.app/">
   <img src="https://img.shields.io/badge/🌐%20Portfolio-Visit%20Website-000000?style=for-the-badge" />
 </a>
 
